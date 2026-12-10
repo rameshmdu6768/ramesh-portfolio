@@ -27,6 +27,9 @@ export function Experience() {
                   <div>
                     <h3 className="card-heading h4 mb-1">{job.role}</h3>
                     <p className="company-name mb-1">{job.company}</p>
+                    {job.period && (
+                      <p className="meta-label mb-1">{job.period}</p>
+                    )}
                     <p className="card-text small mb-0">{job.focus}</p>
                   </div>
                 </div>

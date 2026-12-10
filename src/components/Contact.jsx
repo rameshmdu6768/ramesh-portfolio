@@ -130,7 +130,10 @@ export function Contact() {
                           <span className="placeholder-tag">(Placeholder)</span>
                         </span>
                       ) : (
-                        <a href={`tel:${contact.phone}`} className="contact-link">
+                        <a
+                          href={`tel:${contact.phone.replace(/\s+/g, '')}`}
+                          className="contact-link"
+                        >
                           {contact.phone}
                         </a>
                       )}

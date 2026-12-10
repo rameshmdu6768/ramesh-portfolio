@@ -14,8 +14,8 @@ export function Education() {
 
         <div className="row g-4">
           {education.map((edu) => (
-            <div className="col-lg-8" key={edu.degree}>
-              <div className="surface-card p-4 p-md-5 d-flex flex-column flex-sm-row align-items-start gap-4">
+            <div className="col-lg-6" key={edu.degree}>
+              <div className="surface-card h-100 p-4 p-md-5 d-flex flex-column flex-sm-row align-items-start gap-4">
                 <div className="icon-badge icon-badge-lg flex-shrink-0">
                   <GraduationCap size={24} aria-hidden="true" />
                 </div>

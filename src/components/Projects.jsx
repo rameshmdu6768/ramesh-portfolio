@@ -3,7 +3,7 @@ import { CheckCircle2, Clock, FolderGit2, Layers } from 'lucide-react'
 import { GithubIcon } from './BrandIcons'
 import { portfolioData } from '../data/portfolioData'
 
-const FILTERS = ['All', 'Completed', 'Under Development']
+const FILTERS = ['All', 'Completed', 'Open Source']
 
 export function Projects() {
   const [activeFilter, setActiveFilter] = useState('All')
@@ -12,7 +12,9 @@ export function Projects() {
   const filteredProjects =
     activeFilter === 'All'
       ? projects
-      : projects.filter((project) => project.status === activeFilter)
+      : activeFilter === 'Open Source'
+        ? projects.filter((project) => Boolean(project.githubUrl))
+        : projects.filter((project) => project.status === activeFilter)
 
   return (
     <section id="projects" className="section-block">
