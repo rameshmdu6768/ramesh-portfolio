@@ -215,7 +215,7 @@ export const portfolioData = {
         'Structured relational data handling in MySQL',
         'Role-aware CRUD operations and status tracking',
       ],
-      githubUrl: 'https://github.com/rameshmdu6768/Ordertocash',
+      githubUrl: 'https://github.com/rameshmdu6768/laravel-portfolio',
     },
   ],
 
