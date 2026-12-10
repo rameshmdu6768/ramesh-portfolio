@@ -1,0 +1,67 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1591 >>
+stream
+BT
+/F1 11 Tf
+50 750 Td
+15 TL
+(Ramesh Kumar - PHP Laravel Developer) Tj
+T* (Location: India | Availability: Immediate Joiner | Experience: 3.6 Years) Tj
+T* (GitHub: https://github.com/rameshmdu6768) Tj
+T* () Tj
+T* (PROFESSIONAL SUMMARY) Tj
+T* (PHP Laravel Developer with 3.6 years of experience in developing dynamic web applications,) Tj
+T* (REST APIs, CRM systems, billing software and management systems using Laravel, PHP,) Tj
+T* (React.js, JavaScript, jQuery, MySQL and PostgreSQL.) Tj
+T* () Tj
+T* (TECHNICAL SKILLS) Tj
+T* (Backend: PHP, Laravel, REST API, Authentication & Authorization) Tj
+T* (Frontend: HTML5, CSS3, JavaScript, jQuery, React.js, Bootstrap) Tj
+T* (Database: MySQL, PostgreSQL) Tj
+T* (Tools: Git, GitHub, Postman, VS Code) Tj
+T* () Tj
+T* (WORK EXPERIENCE) Tj
+T* (PHP Laravel Developer - Graph Software Solution) Tj
+T* (PHP Laravel Developer - Elrise Software Solution) Tj
+T* (- Developing Laravel applications and building REST APIs) Tj
+T* (- Database design and optimization, CRUD operations, debugging, and Git collaboration) Tj
+T* () Tj
+T* (PROJECTS) Tj
+T* (1. Order to Cash System \(PHP, Laravel, MySQL, HTML, CSS, JavaScript\)) Tj
+T* (   GitHub: https://github.com/rameshmdu6768/Ordertocash) Tj
+T* (2. Abacux Jewellery Billing Software \(PHP, Laravel, MySQL, JavaScript\)) Tj
+T* (3. Temple Management System \(Laravel, React.js, PostgreSQL\)) Tj
+T* (4. CRM & Task Management System \(PHP, Laravel, MySQL, JavaScript\)) Tj
+T* () Tj
+T* (EDUCATION) Tj
+T* (Bachelor of Engineering \(B.E.\) - Civil Engineering) Tj
+T* (Raja Rajeshwari Engineering and Technology) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001883 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1953
+%%EOF
